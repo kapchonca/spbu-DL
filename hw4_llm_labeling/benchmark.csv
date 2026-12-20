@@ -1,0 +1,91 @@
+split,row_id,text,label,intent
+train,7223,Are money transfers free?,B,transfer_fee_charged
+train,6088,Can you explain why my payment is still pending?,C,pending_transfer
+train,4544,I didn't make these transactions. Is someone else using my card?,A,compromised_card
+train,3617,I don't recognize a charge on my statement.,A,card_payment_not_recognised
+train,4466,I think someone else is using my card.,A,compromised_card
+train,9153,Will it cost extra to add money to an international card?,B,top_up_by_card_charge
+train,610,Why do I see an extra €1 charge on my statement?,B,extra_charge_on_statement
+train,4714,The app is showing a direct debit transaction that I did not perform,A,direct_debit_payment_not_recognised
+train,2554,Why was there a fee for paying by card?,B,card_payment_fee_charged
+train,9343,Why am I charged to get money from the ATM?,B,cash_withdrawal_charge
+train,4639,Is there a way for you to find out why my account was deducted from a seller when I didn't approve of it?,A,direct_debit_payment_not_recognised
+train,5133,I tried to pay through my account but the payment is not going through. What's going on?,C,pending_card_payment
+train,8901,What is this withdrawal as I do not remember making it.,A,cash_withdrawal_not_recognised
+train,8789,Why do I see a random withdrawal in my app?,A,cash_withdrawal_not_recognised
+train,9372,"I am not supposed to be charged a cash withdrawal fee, but I was.",B,cash_withdrawal_charge
+train,6325,How do I get my money back for a duplicated charge?,B,transaction_charged_twice
+train,8476,I topped up but the app denied it,C,top_up_failed
+train,7451,"Hi, I'm in progress of purchasing a flat and am trying to make to make a payment.  An error is appearing, and I need assistance.",C,failed_transfer
+train,6479,I have have multiple charges for one transaction.,B,transaction_charged_twice
+train,2777,The money has not yet been placed in recipients account.,C,transfer_not_received_by_recipient
+train,6098,I have a transfer waiting.,C,pending_transfer
+train,5902,Why did my card payment get declined?,C,declined_card_payment
+train,4960,I needed cash from the ATM but I couldn't get it.,C,declined_cash_withdrawal
+train,3526,Please help.  There is a payment in the app that isn't mine.,A,card_payment_not_recognised
+dev,9146,What are the top-up fees for my card?,B,top_up_by_card_charge
+dev,641,I was charged an extra pound for no reason. Why is that?,B,extra_charge_on_statement
+dev,5205,I have a payment which has not been approved.,C,pending_card_payment
+dev,4698,There is a debit transaction on my statement that I did not make,A,direct_debit_payment_not_recognised
+dev,8886,There's an unauthorized cash withdraw,A,cash_withdrawal_not_recognised
+dev,9506,Why did withdrawing money cost me extra?,B,cash_withdrawal_charge
+dev,6469,I was charged too many times for one transaction.,B,transaction_charged_twice
+dev,3592,I do not recognise this card payment.,A,card_payment_not_recognised
+dev,7498,Why does it say my transfer failed?,C,failed_transfer
+dev,8894,My account shows that I made a cash withdrawal but I cannot remember doing so!,A,cash_withdrawal_not_recognised
+dev,5885,Explain why my card payment wouldn't go through.,C,declined_card_payment
+dev,5998,What's the time frame on EU transfers? I purchased something a couple of days ago but the seller hasn't received my payment.,C,pending_transfer
+dev,3605,There is a weird payment in my statement.,A,card_payment_not_recognised
+dev,8536,My top up isnt working,C,top_up_failed
+dev,6430,My card was declined but it shows as multiple charges?,B,transaction_charged_twice
+dev,7200,Why are you charging me a transfer fee?,B,transfer_fee_charged
+dev,4498,What should I do if someone else used my card?,A,compromised_card
+dev,5017,I am having trouble withdrawing cash.,C,declined_cash_withdrawal
+test,1813,I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?,C,declined_card_payment
+test,1100,"Please put a freeze on my card,  I am worried there has been some payments on it and I don't know what for.",A,card_payment_not_recognised
+test,2810,I just topped off my card will I be charged for it?,B,top_up_by_card_charge
+test,2207,im not paying this transfer fee,B,transfer_fee_charged
+test,2749,What do I do if I notice a strange withdrawl in my statement?,A,cash_withdrawal_not_recognised
+test,1503,why does the app show a direct debit payment that I did not authorize,A,direct_debit_payment_not_recognised
+test,1591,The ATM isn't giving out any money.,C,declined_cash_withdrawal
+test,2728,The app said I withdrew cash at an ATM and I didn't,A,cash_withdrawal_not_recognised
+test,182,I have a 1 euro fee on my statement.,B,extra_charge_on_statement
+test,1867,Someone transferred money to me and it doesn't show,C,pending_transfer
+test,1600,"My card payment is still on hold, why is it so?",C,pending_card_payment
+test,207,"I got some cash of an ATM earlier but this shows up as pending in the app. How can this be still pending, I've got the cash already?",C,pending_cash_withdrawal
+test,807,There is an unauthorized fee.,B,card_payment_fee_charged
+test,2881,How come I was charged extra when I withdrew cash?,B,cash_withdrawal_charge
+test,212,My cash in the ATM is still pending,C,pending_cash_withdrawal
+test,859,I sent money.  They haven't received it.,C,transfer_not_received_by_recipient
+test,1095,There is a payment that is not mine.,A,card_payment_not_recognised
+test,1877,My transfer hasn't gone through yet.,C,pending_transfer
+test,1976,Why is there a transaction that shows multiple times?,B,transaction_charged_twice
+test,1514,There is a direct debit I do not recognise in my statement,A,direct_debit_payment_not_recognised
+test,1424,"The transactions showing up are strange, I think my card was used without me knowing.",A,compromised_card
+test,2732,I checked the app and saw an extra cash withdrawal that I didn't authorize,A,cash_withdrawal_not_recognised
+test,386,My card stopped working when I use it,C,card_not_working
+test,810,Why did I have to pay extra because I paid with card?,B,card_payment_fee_charged
+test,1979,I had a duplicate card and got charged twice. How do I resolve this?,B,transaction_charged_twice
+test,1506,I don't think I made this charge on my debit statement.,A,direct_debit_payment_not_recognised
+test,1114,Some of my card payments look different than where I purchased products from. Why is that?,A,card_payment_not_recognised
+test,1085,I did not make this card payment.,A,card_payment_not_recognised
+test,1101,I think my statement has a fraudulent charge,A,card_payment_not_recognised
+test,1996,There is more than one of the same transaction on my account.,B,transaction_charged_twice
+test,2235,I transferred money and was charged and want to know why.,B,transfer_fee_charged
+test,1963,I would like to know why I was charged twice for my purchase.,B,transaction_charged_twice
+test,1741,"When I submit a transfer, it is being declined.  The information I put in has been reviewed.",C,declined_transfer
+test,2304,My transfer appeared not to work.,C,failed_transfer
+test,2225,There was an extra charge when I made a transfer.,B,transfer_fee_charged
+test,839,They charged me for paying with my card.,B,card_payment_fee_charged
+test,1501,"I am seeing a weird payment showing up that I know I did not make, how can I get it cancelled?",A,direct_debit_payment_not_recognised
+test,176,I need information about an extra €1 fee in my statement.,B,extra_charge_on_statement
+test,1987,My card has been charged two separate times for a single transaction.,B,transaction_charged_twice
+test,853,"I just finished sending money, but it's not logging on the recipient side.",C,transfer_not_received_by_recipient
+test,2908,Is there a limit on how much I can withdraw from my account without being charged?,B,cash_withdrawal_charge
+test,2668,What's the deal? My card was just denied for top up. Why is it not going through?,C,top_up_failed
+test,1414,I think someone else is using my card.  There are transactions I didn't make.,A,compromised_card
+test,1614,I am waiting for a payment to go through.,C,pending_card_payment
+test,1483,I don't understand where this debit came from and want it removed.,A,direct_debit_payment_not_recognised
+test,1826,"My card was rejected at the store for some reason, can you look into this for me?",C,declined_card_payment
+test,1817,Do you know why my card payment did not work?,C,declined_card_payment
+test,1432,"There are a few transaction that I don't recognize, I think someone managed to get my card details and use it.",A,compromised_card
