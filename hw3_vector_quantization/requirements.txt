@@ -1,0 +1,16 @@
+# torch is needed only to compute the text embeddings. For quantization.ipynb
+# the CPU build is enough:
+# pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+# train_size.ipynb was run with the CUDA build of the rented machine image
+# (torch 2.14.1+cu126); the other versions were the same.
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+threadpoolctl==3.8.0
+pandas==3.1.2
+matplotlib==3.11.2
+torch==2.15.0
+sentence-transformers==6.3.0
+datasets==5.2.0
+jupyter==1.1.1
+pytest==9.2.0
